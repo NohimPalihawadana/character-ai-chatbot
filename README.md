@@ -4,6 +4,20 @@ An interactive AI-powered chatbot that allows users to have conversations with d
 
 Users can select a character, interact with it through a chat interface, and maintain conversational context throughout the session.
 
+## Application Screenshots
+
+### Main Interface
+
+![Main Chatbot Interface](screenshots/Initial Screen.png)
+
+### Character Selection
+
+![Character Selection](screenshots/Character Selection.png)
+
+### Example Conversation
+
+![Example Conversation](screenshots/Example Conversation.png)
+
 ## Features
 
 - **Multiple AI Personas:** Choose between Sherlock Holmes, Tony Stark, Yoda, Hermione Granger, and Sleepy Cat.
