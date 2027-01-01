@@ -8,15 +8,15 @@ Users can select a character, interact with it through a chat interface, and mai
 
 ### Main Interface
 
-![Main Chatbot Interface](screenshots/Initial Screen.png)
+![Main Chatbot Interface](screenshots/initial-screen.png)
 
 ### Character Selection
 
-![Character Selection](screenshots/Character Selection.png)
+![Character Selection](screenshots/character-selection.png)
 
 ### Example Conversation
 
-![Example Conversation](screenshots/Example Conversation.png)
+![Example Conversation](screenshots/example-conversation.png)
 
 ## Features
 
@@ -60,6 +60,9 @@ character-ai-chatbot/
 │   └── test_openai_service.py
 │
 ├── screenshots/
+│   ├── initial-screen.png
+│   ├── character-selection.png
+│   └── example-conversation.png
 │
 ├── .env.example
 ├── .gitignore
@@ -88,7 +91,7 @@ The application follows a modular structure with separate responsibilities:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/character-ai-chatbot.git
+git clone https://github.com/NohimPalihawadana/character-ai-chatbot.git
 cd character-ai-chatbot
 ```
 
@@ -160,18 +163,6 @@ The application uses environment variables for API configuration.
 
 The default model is `gpt-4o-mini`.
 
-## Future Improvements
-
-Potential improvements for future versions include:
-
-- Persistent conversation storage.
-- Custom persona creation.
-- Conversation export.
-- Improved chat interface and user experience.
-- Deployment to a cloud hosting platform.
-- More comprehensive automated tests.
-
 ## Disclaimer
 
 This is an independent educational software project developed for learning and portfolio purposes. The fictional-character personas are inspired by existing fictional characters and are not official representations or endorsements.
-
