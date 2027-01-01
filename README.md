@@ -109,7 +109,6 @@ OPENAI_MODEL=gpt-4o-mini
 
 Replace the placeholder with your actual OpenAI API key.
 
-**Important:** Never commit your `.env` file or expose your API key publicly.
 
 ### 5. Run the application
 
